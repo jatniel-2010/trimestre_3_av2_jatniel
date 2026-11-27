@@ -28,6 +28,7 @@ programa
 
    
    limpa()
+   
 					escreva("--- CATÁLOGO DE PRODUTOS ---\n")
 					escreva("1. Camisa Esportiva (Estoque: ", estoque_prod1, ") - R$ ", preco_prod1, "\n")
 					escreva("2. Boné Casual      (Estoque: ", estoque_prod2, ") - R$ ", preco_prod2, "\n")
@@ -78,6 +79,8 @@ programa
     }
     
 	funcao inicio()
+
+
 	{
 
 		// 1. LAÇO PRINCIPAL DO SISTEMA
@@ -98,11 +101,14 @@ programa
 			leia(opcao_menu_principal)
 
 			escolha (opcao_menu_principal){
+
 				// ====================================================
 				// C - CREATE (Adicionar Itens ao Carrinho)
 				// ====================================================
 				caso 1:
+
        adicionar_produto()
+
 				pare
   
 				// ====================================================
