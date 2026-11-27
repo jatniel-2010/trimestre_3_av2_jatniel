@@ -24,8 +24,10 @@ programa
 		real valor_desconto = 0.0
 		real valor_final = 0.0
 
-    funcao adicionar_produto (){
+    funcao adicionar_produto () {
 
+
+   
    limpa()
 					escreva("--- CATÁLOGO DE PRODUTOS ---\n")
 					escreva("1. Camisa Esportiva (Estoque: ", estoque_prod1, ") - R$ ", preco_prod1, "\n")
@@ -74,8 +76,8 @@ programa
 					escreva("\nPressione ENTER para voltar ao menu...")
 					leia(tecla_pausa)
 					pare
-   
-
+    
+    
 	funcao inicio()
 	{
 
@@ -101,7 +103,9 @@ programa
 				// C - CREATE (Adicionar Itens ao Carrinho)
 				// ====================================================
 				caso 1:
-					
+       adicionar_produto()
+				pare
+  
 				// ====================================================
 				// R - READ (Visualizar o Carrinho)
 				// ====================================================
@@ -306,4 +310,5 @@ programa
 			escreva("Carrinho vazio. Compra cancelada.\n")
 		}
 	}
+  }
 }
