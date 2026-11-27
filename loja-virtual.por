@@ -26,7 +26,6 @@ programa
 
     funcao adicionar_produto () {
 
-
    
    limpa()
 					escreva("--- CATÁLOGO DE PRODUTOS ---\n")
@@ -75,8 +74,8 @@ programa
 					
 					escreva("\nPressione ENTER para voltar ao menu...")
 					leia(tecla_pausa)
-					pare
-    
+				
+    }
     
 	funcao inicio()
 	{
@@ -309,6 +308,6 @@ programa
 		{
 			escreva("Carrinho vazio. Compra cancelada.\n")
 		}
-	}
+	
   }
 }
